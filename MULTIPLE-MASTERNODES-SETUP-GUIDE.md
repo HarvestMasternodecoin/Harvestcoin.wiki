@@ -23,7 +23,8 @@ Step-by-step guide for starting multiple masternodes(3 masternodes in this examp
 
 7 - Press Win+R and type "cmd" and press Enter
 
-8 - Now type there: echo start Harvest-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
+8 - Now type there: 
+echo start Harvest-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
 
 9 - Move file "startmn1.cmd" from Desktop to the "HarvestMN1" folder
 
