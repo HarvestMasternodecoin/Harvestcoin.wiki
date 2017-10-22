@@ -1,4 +1,3 @@
-**MASTERNODE GUIDE FOR WINDOWS**
 Open and Run the HARVEST wallet for the first time.  In the lower left hand corner of the User Interface, you will see “Synchronizing with network” and other sync messages each time you open your HARVEST Wallet. If there is a problem synchronizing, it may say “No Block Source Available” instead. If this happens, just close and re-open the wallet until it synchronizes. 
 
 Go to Tools -> Debug Console.
@@ -6,6 +5,7 @@ Go to Tools -> Debug Console.
 In the Console window enter getaccountaddress 0 and copy the result. This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. Pay 2500 HARVEST exactly into this address. No more, no less.
 
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then paste in the following two lines.
+
 masternode=1
 masternodeprivkey=
 
