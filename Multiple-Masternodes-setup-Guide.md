@@ -5,19 +5,31 @@ Requirements
 
 **STEP 1 :Prepairingmasternodes**
 1 - Choose the place where you will hold you masternodesdirs (you need 1Gb free space for every masternode)
+
 2 - Create folder "HarvestMN1" there
+
 3 - Copy file "Harvest-qt.exe" in folder "HarvestMN1"
+
 4 - Create in folder "HarvestMN1" new folder "data"
+
 5 - Copy file "blk0001.dat" and folder "txleveldb" in created folder "data" 
+
 6 - Rename "Harvest-qt.exe" to the "Harvest-mn1.exe" 
+
 7 - Press Win+R and type "cmd" and press Enter
+
 8 - Now type there:  echo start Harvest-mn1.exe -datadir=./data > %homepath%/Desktop/startmn1.cmd
+
 9 - Move file "startmn1.cmd" from Desktop to the "HarvestMN1" folder
+
 10 - Repeat the process from step 2 for each masternode you want to created, with changing mn1 to mn2, mn3
+
 11 - Run startmn1.cmd, startmn2.cmd and startmn3.cmd, wait for complete loading wallets and complete syncing with blockchain
+
 12 - Now you can exit from each running masternode wallets
 
 **STEP 2 :Prepairing controller wallet**
+
 1 - Open your main wallet where you have your coins
 2 - Go to Recieve tab
 3 - Press button "New address" and enter "Masternode 1" in Label (do not check "Stealth address")
