@@ -4,4 +4,8 @@ Welcome to the Harvestcoin wiki!
 
 [MULTIPLE MASTERNODES SETUP GUIDE](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/MULTIPLE-MASTERNODES-SETUP-GUIDE)
 
+[WWW.HARVESTCOIN.ORG](url=https://www.harvestcoin.org)
 [Harvest Masternode coin/ bitcointalk.org](https://bitcointalk.org/index.php?topic=2243947.0)
+[https://twitter.com/HarvestMnCoin](https://twitter.com/HarvestMnCoin)
+[JOIN SLACK CHANNEL](https://harvestmasternodecoin.slack.com/join/shared_invite/enQtMjQ4MTUwMTIwMjI4LWI2NjBkODhkYTIxYmFjMTc5NjNjMGM4ZTcxZGI0ZTNiYWFiM2NkZWNmNmZlZmNhZWE3ODc3NjYzNGQzYTcyZjA)
+[TELEGRAM](https://t.me/harvestcoin)
