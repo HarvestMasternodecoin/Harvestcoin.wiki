@@ -1,5 +1,7 @@
+v2.0
+-------------------------------------------------------------------------------------------
 This is a step by step procedure to setup a HarvestCoin Hot-Cold VPS Masternode on Windows.
---------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------
 
 We will be setting up two masternode wallets:
 
@@ -66,7 +68,9 @@ masternodeprivkey=	(your local masternode private key)
 masternodeaddr=		(IP:Port)
 
 
-Go back to your Notepad and copy-paste your private key after the equals sign of “masternodeprivkey=”. 
+Go back to your Notepad and copy-paste your private key after the equals sign of “masternodeprivkey=”.
+Paste the IP and PORT after masternodeaddr=   (example 23.34.32.220:12116)  
+IP is your remote VPS IP Address, Port for this coin is 12116  
 Now save and close the Harvest.conf file.
 
 One thing done.
@@ -128,7 +132,8 @@ The Local side is done, now we need to setup the VPS:
 Setting up the remote HarvestCoin Wallet On VPS 
 ------------------------------------------------
 
-* Ubuntu 14.04 is Required, this tutorail is not compatible with Ubuntu 16.04!
+* This is based on Crave's masternode setup by clif-on-crypto on steemit: 
+https://steemit.com/crave/@cliff-on-crypto/how-to-setup-your-crave-masternode-on-vps-with-video-tutorial
 
 Once you purchased a fresh VPS with Ubuntu 14.04, and you are connected to it with Bitvise or similar software:
 
@@ -137,69 +142,97 @@ We will be copy-pasting commands one by one in the VPS console:
 (in Ubuntu console you paste using right click-enter. Ctrl-C and Ctrl-V doesn't work. Selection automatically copies to clipboard also).
 
 
-Updating Ubuntu
-----------------
+Starting and Updating Ubuntu:
 
-Do this:
+(Copy paste these commands):
 
 sudo apt-get update
 
 apt-get upgrade
 
-
-Installing Essentials:
-------------------
-sudo apt-get install build-essential libtool autotools-dev pkg-config libssl-dev libboost-all-dev autoconf automake libdb4.8 libdb4.8-dev libdb4.8++-dev libgmp-dev openssl
-
-(That is one big command by the way)
-
-Install libsecp256k1 as a root:
---------------------
-sudo apt-get install git
-git clone https://github.com/bitcoin-core/secp256k1
-cd ~/secp256k1
-./autogen.sh
-./configure
-make
-./tests
-sudo make install  # optional
-
-Berkeley:
----------------------
-sudo apt-get install software-properties-common
+(press enter to continue when asked)
 
 
+If you want more security you can create a new user (optional but recommended):
+
+adduser newUsername
+usermod -aG sudo newUsername
+
+(Return to your ssh client and log in again with this new user).
 
 
-sudo add-apt-repository ppa:bitcoin/bitcoin
+Step 2: Making swapfile:
 
-
-sudo apt-get install libdb4.8-dev libdb4.8++-dev
-
-new messages
-
-
-
-Swap Memory For Memory Allocation:
-----------
 sudo dd if=/dev/zero of=/var/swap.img bs=1024k count=1000
 sudo mkswap /var/swap.img
 sudo swapon /var/swap.img
+
+
+To make the swap file persist after rebooted:
+
 sudo chmod 0600 /var/swap.img
 sudo chown root:root /var/swap.img
-sudo nano /etc/fstab 
- 
-----Note Edit as Nano-----
+sudo nano /etc/fstab
+
+Append the following line to the end of the file:
+
 /var/swap.img none swap sw 0 0
 
-##(Save and exit)
+Save the file and exit
 
-cd ~
+Step 3: Firewall ( can do this step at anytime )
+
+sudo apt-get ufw
+sudo ufw allow OpenSSH
+sudo ufw allow 9999
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw enable
+
+Step 4 : Compiling the wallet
+
+sudo apt-get install git
 git clone https://github.com/HarvestMasternodecoin/Harvestcoin.git
-cd ~/Harvestcoin/src
-make -f makefile.unix # Headless
 
----Note edit as nano------
+Step 5: You need to install dependencies
+
+sudo apt-get -y update && sudo apt-get -y install build-essential libssl-dev libdb++-dev libboost-all-dev libcrypto++-dev libqrencode-dev libminiupnpc-dev libgmp-dev libgmp3-dev autoconf autogen automake libtool
+
+cd ~/Harvestcoin/src
+make -f makefile.unix
+
+(this step takes a while, make sure it does not give you an error message at the end)
+
+
+* -Optional-
+*
+* Once completed, to see if the wallet is ready you can type:
+
+* ls
+
+* If you have the file called Harvesd in the list, that is your VPS wallet.
+
+* If you want to see the different functions of your wallet you can type:
+
+* ./Harvestd help 
+
+* -This was optional, only to help in case of problems or if you are curious-
+
+
+
+
+Step 6: Now you can Start your VPS masternode:
+
+
+./Harvestd
+
+(It should say   - It is recommended you use the following random password:   etc...
+
+And exit normally, it wants you to set a user and password in the file ~/.Harvest/Harvest.conf
+You can use the password it suggests, or use another one you choose.
+
+
+Step 7: Editing Harvest.conf to set user and password (Note edit as nano)
 
 nano ~/.Harvest/Harvest.conf
 
@@ -208,35 +241,28 @@ nano ~/.Harvest/Harvest.conf
 
 rpcuser=yourusername
 
-rpcpassword=yourpassword
-
-
-
+rpcpassword=yourlongandverysecurepassword
 
 rpcallowip=127.0.0.1
 
-
-
-
 daemon=1
 server=1
-
-
 listen=1
-
 
 ##(Save And Exit)
 
 
-cd ~/Harvestcoin/src
+Let's Start the server again:
 
-To run Control Wallet do this 
+
 ./Harvestd
 
-You should see server starting
+You should see server starting, and let it sync for a while.
 
 To check the status of your masternode, 
 
+
+Press enter to get command line active if it's not
 ./Harvestd getinfo 
 
 
@@ -255,4 +281,3 @@ If you get "status" : 1 it's all good! You don't need to keep you local open now
 If it's not working i suggest you go to the HarvestCoin slack to ask for help https://harvestmasternodecoin.slack.com
 
 Enjoy your rewards !  
-
