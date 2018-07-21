@@ -37,15 +37,15 @@ Masternode deposit address:
 Masternode private key:
 Remote IP address:
 Port:12116
-Valid 2500 HC Transaction Hash:
-Valid 2500 HC Transaction Index:
+Valid 5000 HC Transaction Hash:
+Valid 5000 HC Transaction Index:
 
 To find those infos, 
 Go to Help -> Debug Window and Select The Console Tab
 
 In the Console window bottom field, type getaccountaddress 0 and copy the result to your notepad.
-This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. Pay 2500 HARVEST exactly into this address. No more, no less.
-If you were sent more or less than 2500 HC, send exactly 2500 to yourself so you have a valid transaction.
+This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. Pay 5000 HARVEST exactly into this address. No more, no less.
+If you were sent more or less than 5000 HC, send exactly 5000 to yourself so you have a valid transaction.
 You need 15 confirmations on your valid tx to start your masternode.
 
 In the Console Debug window enter “masternode genkey” and copy the result to your notepad.
@@ -76,7 +76,7 @@ Now save and close the Harvest.conf file.
 One thing done.
 
 Now we need to find the Valid transaction proof:  
-(You need to have already made your exact 2500 transaction, and have the wallet unlocked sync, and 15 confirmations for this).
+(You need to have already made your exact 5000 transaction, and have the wallet unlocked sync, and 15 confirmations for this).
 
 Go to the help, debug window, console.
 
