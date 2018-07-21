@@ -6,7 +6,7 @@ Step-by-step guide for starting multiple masternodes (3 masternodes in this exam
 
 Requirements
 
- - Harvest wallet running on your local computer with at least 2500 harvestcoins for every masternode 
+ - Harvest wallet running on your local computer with at least 5000 harvestcoins for every masternode 
  - white static IP with open ports for masternodes
 ------------------------------------
 STEP 1 : Preparing masternodes
@@ -52,7 +52,7 @@ STEP 2 : Preparing controller wallet
 
 5 - Press button "New address" and enter "Masternode 3" in Label (do not check "Stealth address")
 
-4 - Send to all this address exactly 2500 Harvest by one transaction. This can be done by going to Send button and clicking on add recipient two times. And fill all 3 address on pay to and 2500 as amount.
+4 - Send to all this address exactly 5000 Harvest by one transaction. This can be done by going to Send button and clicking on add recipient two times. And fill all 3 address on pay to and 5000 as amount.
  
 5 - Wait for 1 confirmation of transaction and go to the Debug console
 
