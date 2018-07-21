@@ -8,7 +8,7 @@ In the Console window enter getaccountaddress 0 and copy the result.
 
 This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit the coins to create a masternode. 
 
-Pay 2500 HARVEST exactly into this address. No more, no less.
+Pay 5000 HARVEST exactly into this address. No more, no less.
 
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then paste in the following two lines.
 
