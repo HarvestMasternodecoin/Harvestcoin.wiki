@@ -1,5 +1,5 @@
 Welcome to the Harvestcoin wiki!
-
+[MASTERNODE GUIDE WITH SCREEN SHOTS]  (https://www.harvestcoin.org/MN_Setup_Guide_With_Screenshots.pdf )
 [BASIC MASTERNODE GUIDE FOR WINDOWS](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/BASIC-MASTERNODE-GUIDE-FOR-WINDOWS)
 
 [MULTIPLE MASTERNODES SETUP GUIDE](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/MULTIPLE-MASTERNODES-SETUP-GUIDE)
