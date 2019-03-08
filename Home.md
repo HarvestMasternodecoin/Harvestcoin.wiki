@@ -9,7 +9,7 @@ Welcome to the Harvestcoin wiki!
 [HarvestCoin Hot Cold VPS Masternode on Windows](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/HarvestCoin-Hot-Cold-VPS-Masternode-on-Windows)
 
 [Compiling Control Wallet Harvest Masternode Coin Ubuntu 14.04](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/Compiling-Control-Wallet-Harvest-Masternode-Coin----Ubuntu-14.04) 
-[Bootstrap Download Link ](https://www.harvestcoin.org/documents/Harvest-60032-bootstrap (2).zip)
+[Bootstrap Download Link](https://www.harvestcoin.org/documents/Harvest-60032-bootstrap (2).zip)
 
 _______________________________________________________________________
 ---------------------------------------------------------------------
