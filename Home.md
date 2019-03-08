@@ -11,7 +11,7 @@ Welcome to the Harvestcoin wiki!
 [Compiling Control Wallet Harvest Masternode Coin Ubuntu 14.04](https://github.com/HarvestMasternodecoin/Harvestcoin/wiki/Compiling-Control-Wallet-Harvest-Masternode-Coin----Ubuntu-14.04) 
 ____________________________________________________________________
 ---------------------------------------------------------------------
-
+[DOWNLOAD BOOTSTRAP LINK](https://www.harvestcoin.org/documents/Harvest-60032-bootstrap.zip)
 
 
 [WWW.HARVESTCOIN.ORG](https://www.harvestcoin.org)
